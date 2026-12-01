@@ -1,0 +1,24 @@
+{
+  "name": "輕盈日誌 — 台灣體態與飲食追蹤",
+  "short_name": "輕盈日誌",
+  "description": "純本機儲存、台灣在地化飲食與體態追蹤 App（支援 BYOK Gemini 拍照辨識與外部 AI 貼上解析）",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0d9488",
+  "lang": "zh-Hant-TW",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
