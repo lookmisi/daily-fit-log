@@ -70,13 +70,38 @@
       margin-bottom: 12px;
       box-shadow: var(--shadow);
     }
-    .mint-hero h1 { margin: 0; font-size: 20px; font-weight: 800; color: var(--mint-ink); letter-spacing: 0.3px; }
+    .peach-hero {
+      background: linear-gradient(135deg, #ffe5d0 0%, #fff4eb 100%);
+      border-radius: 24px; padding: 16px 14px 14px; margin-bottom: 12px; box-shadow: var(--shadow);
+    }
+    [data-theme="dark"] .peach-hero { background: linear-gradient(135deg, #3a261b 0%, #1d1a18 100%); }
+    .sky-hero {
+      background: linear-gradient(135deg, #d5edff 0%, #eaf7fa 100%);
+      border-radius: 24px; padding: 16px 14px 14px; margin-bottom: 12px; box-shadow: var(--shadow);
+    }
+    [data-theme="dark"] .sky-hero { background: linear-gradient(135deg, #132d42 0%, #14222b 100%); }
+    .lavender-hero {
+      background: linear-gradient(135deg, #e7e2ff 0%, #f0f4ff 100%);
+      border-radius: 24px; padding: 16px 14px 14px; margin-bottom: 12px; box-shadow: var(--shadow);
+    }
+    [data-theme="dark"] .lavender-hero { background: linear-gradient(135deg, #251e3b 0%, #171a29 100%); }
+    .peach-hero h1, .sky-hero h1, .lavender-hero h1, .mint-hero h1 {
+      margin: 0; font-size: 20px; font-weight: 800; color: var(--mint-ink); letter-spacing: 0.3px;
+    }
     .mint-hero-sub { font-size: 11.5px; color: var(--muted); font-weight: 600; margin-top: 2px; }
     .card {
       background: var(--card); border: 1px solid var(--border);
       border-radius: 20px; padding: 15px; margin-bottom: 12px;
       box-shadow: var(--shadow);
     }
+    .card-ai {
+      background: #eef3ff; border-color: #c5d5fc;
+    }
+    [data-theme="dark"] .card-ai { background: #172233; border-color: #2b3e5c; }
+    .card-warm {
+      background: #fffaf0; border-color: #f5e1bc;
+    }
+    [data-theme="dark"] .card-warm { background: #242018; border-color: #453b27; }
     .sec-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
     .sec-badge {
       width: 34px; height: 34px; border-radius: 11px; flex-shrink: 0;
@@ -104,6 +129,10 @@
     button:active { opacity: 0.78; transform: scale(0.98); }
     .btn-primary { background: var(--primary-deep); color: #ffffff; }
     [data-theme="dark"] .btn-primary { color: #042f2e; }
+    .btn-navy { background: #0e3a63; color: #ffffff; }
+    [data-theme="dark"] .btn-navy { background: #38bdf8; color: #082f49; }
+    .btn-sky { background: #cae6ff; color: #0c4a6e; }
+    [data-theme="dark"] .btn-sky { background: #233b59; color: #bae6fd; }
     .btn-secondary { background: var(--surface); color: var(--fg); border: 1px solid var(--border); }
     .btn-outline { background: transparent; color: var(--primary-deep); border: 1px solid var(--border); }
     [data-theme="dark"] .btn-outline { color: var(--primary); }
@@ -139,7 +168,7 @@
       padding: 4px; border-radius: 14px; background: var(--surface);
     }
     .seg-btn {
-      padding: 8px 6px; border-radius: 11px; font-size: 12.5px; background: transparent; color: var(--muted); font-weight: 600;
+      padding: 8px 4px; border-radius: 11px; font-size: 12px; background: transparent; color: var(--muted); font-weight: 600;
     }
     .seg-btn.active { background: var(--primary-deep); color: #ffffff; font-weight: 700; }
     [data-theme="dark"] .seg-btn.active { color: #042f2e; }
@@ -149,40 +178,38 @@
       margin-bottom: 10px;
     }
     .substep { display: flex; align-items: flex-start; gap: 6px; font-size: 12.5px; font-weight: 600; margin-bottom: 6px; }
-    .substep-num { color: var(--primary); font-weight: 800; flex-shrink: 0; }
+    .substep-num { color: #4338ca; font-weight: 800; flex-shrink: 0; }
+    [data-theme="dark"] .substep-num { color: #a5b4fc; }
 
     /* 4-color meal type pills */
     .mtype-pill {
-      display: flex; flex-direction: column; align-items: center; gap: 2px;
-      padding: 9px 4px; border-radius: 14px; background: var(--surface);
-      border: 1.5px solid transparent; color: var(--muted); font-size: 12px; font-weight: 600;
+      display: flex; align-items: center; justify-content: center; gap: 3px;
+      padding: 9px 4px; border-radius: 999px; background: var(--surface);
+      border: 1.4px solid transparent; color: var(--muted); font-size: 12px; font-weight: 700;
     }
-    .mtype-pill .mt-ico { font-size: 17px; line-height: 1.1; }
-    .mtype-pill.active-早餐 { background: rgba(217,119,6,0.16); border-color: #d97706; color: #b45309; font-weight: 800; }
-    .mtype-pill.active-午餐 { background: rgba(15,118,110,0.16); border-color: #0f766e; color: #0f766e; font-weight: 800; }
-    .mtype-pill.active-晚餐 { background: rgba(79,70,229,0.16); border-color: #4f46e5; color: #4338ca; font-weight: 800; }
-    .mtype-pill.active-點心 { background: rgba(219,39,119,0.16); border-color: #db2777; color: #be185d; font-weight: 800; }
-    [data-theme="dark"] .mtype-pill[class*="active-"] { color: #ffffff; }
+    .mtype-pill.active-早餐 { background: #e09f3e; border-color: #e09f3e; color: #ffffff; }
+    .mtype-pill.active-午餐 { background: #0f766e; border-color: #0f766e; color: #ffffff; }
+    .mtype-pill.active-晚餐 { background: #5b6ad0; border-color: #5b6ad0; color: #ffffff; }
+    .mtype-pill.active-點心 { background: #db6b8b; border-color: #db6b8b; color: #ffffff; }
 
     /* 5-color Bento macro summary */
-    .macro-pill {
-      text-align: center; padding: 7px 2px; border-radius: 12px;
-    }
-    .macro-pill .mp-lbl { font-size: 10px; font-weight: 700; }
+    .macro-pill { text-align: center; padding: 7px 2px; border-radius: 12px; }
+    .macro-pill .mp-lbl { font-size: 10px; font-weight: 800; }
     .macro-pill .mp-val { font-size: 13px; font-weight: 800; margin: 1px 0; }
     .macro-pill .mp-u { font-size: 9.5px; color: var(--muted); }
 
-    /* Distinct per-dish edit card */
+    /* Distinct per-dish edit card with colored left accent stripe */
     .dish-edit-card {
-      padding: 12px; border-radius: 16px; margin-bottom: 11px;
-      background: var(--bg); border: 1px solid var(--border);
+      padding: 12px 12px 12px 15px; border-radius: 16px; margin-bottom: 11px;
+      background: var(--card); border: 1px solid var(--border);
+      border-left: 6px solid #f97316;
     }
     .dish-num-tag {
-      display: inline-block; padding: 2px 8px; border-radius: 8px; font-size: 11px; font-weight: 800;
-      background: var(--primary-soft); color: var(--primary);
+      display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 11px; font-weight: 800;
+      color: #ffffff;
     }
-    .nut-cell label { text-align: center; font-size: 10px; font-weight: 700; margin-bottom: 3px; }
-    .nut-cell input { text-align: center; padding: 7px 3px; font-size: 12.5px; font-weight: 700; border-radius: 10px; }
+    .nut-cell label { text-align: center; font-size: 10px; font-weight: 800; margin-bottom: 3px; }
+    .nut-cell input { text-align: center; padding: 8px 3px; font-size: 12.5px; font-weight: 800; border-radius: 10px; }
 
     /* 7-day horizontal week strip */
     .week-strip { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-top: 10px; }
@@ -232,32 +259,41 @@
     .dish-row { padding: 7px 0; border-top: 1px dashed var(--border); }
     .dish-row:first-child { border-top: none; }
 
-    /* Body hero summary & range strip & monthly accordion */
-    .body-hero-box {
-      background: rgba(255,255,255,0.78); border-radius: 16px; padding: 12px 8px; margin-top: 12px;
-      display: grid; grid-template-columns: repeat(3, 1fr); text-align: center;
-    }
-    [data-theme="dark"] .body-hero-box { background: rgba(22,34,38,0.85); }
-    .body-stat-lbl { font-size: 11px; color: var(--muted); font-weight: 600; }
-    .body-stat-val { font-size: 17px; font-weight: 800; color: var(--mint-ink); margin-top: 2px; }
+    /* Body pastel tiles & inputs & lavender monthly accordion */
+    .body-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
+    .btile { border-radius: 16px; padding: 10px 6px; text-align: center; }
+    .btile-sky { background: #c7e6ff; color: #0b3a5e; }
+    .btile-amber { background: #fde0a8; color: #78350f; }
+    .btile-mint { background: #c3f0dc; color: #0a3d36; }
+    [data-theme="dark"] .btile-sky { background: #1a3a54; color: #e0f2fe; }
+    [data-theme="dark"] .btile-amber { background: #473416; color: #fef3c7; }
+    [data-theme="dark"] .btile-mint { background: #153d36; color: #ccfbf1; }
+    .btile-lbl { font-size: 11px; opacity: 0.85; font-weight: 700; }
+    .btile-val { font-size: 16px; font-weight: 800; margin-top: 2px; }
+    .btile-sub { font-size: 10.5px; font-weight: 700; margin-top: 1px; }
+    .inp-sky { background: #d9eeff !important; border-color: #b3dbfa !important; color: #0b3a5e !important; }
+    .inp-amber { background: #fee7b8 !important; border-color: #f7d08a !important; color: #78350f !important; }
+    [data-theme="dark"] .inp-sky { background: #18344b !important; border-color: #285275 !important; color: #ffffff !important; }
+    [data-theme="dark"] .inp-amber { background: #3e2e14 !important; border-color: #664b1f !important; color: #ffffff !important; }
     .range-strip {
       display: grid; grid-template-columns: repeat(3, 1fr); text-align: center;
-      padding: 9px 6px; border-radius: 14px; background: var(--surface); margin: 10px 0;
+      padding: 9px 6px; border-radius: 14px; background: #e6f4ff; margin: 10px 0;
     }
-    .delta-pill {
-      display: inline-block; padding: 1px 7px; border-radius: 999px; font-size: 10.5px; font-weight: 700; margin-left: 6px;
+    [data-theme="dark"] .range-strip { background: #183145; }
+    .fat-badge {
+      display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 11px; font-weight: 700;
+      background: #fef0ce; color: #92400e; margin-left: 6px;
     }
-    .delta-down { background: rgba(13,148,136,0.16); color: #0f766e; }
-    .delta-up { background: rgba(217,119,6,0.16); color: #b45309; }
-    [data-theme="dark"] .delta-down { color: #5eead4; }
-    [data-theme="dark"] .delta-up { color: #fcd34d; }
+    [data-theme="dark"] .fat-badge { background: #473416; color: #fcd34d; }
     .month-group {
-      border-radius: 14px; background: var(--bg); border: 1px solid var(--border); margin-bottom: 8px; overflow: hidden;
+      border-radius: 14px; background: #eee8ff; border: 1px solid #d9ccfa; margin-bottom: 8px; overflow: hidden;
     }
+    [data-theme="dark"] .month-group { background: #261e3a; border-color: #3e315e; }
     .month-head {
       width: 100%; display: flex; align-items: center; justify-content: space-between;
-      padding: 10px 12px; background: transparent; color: var(--fg); font-size: 13px; border-radius: 0;
+      padding: 10px 12px; background: transparent; color: #3b1a78; font-size: 13px; border-radius: 0;
     }
+    [data-theme="dark"] .month-head { color: #e9d5ff; }
     .month-body { padding: 0 10px 8px; }
 
     /* Range calendar */
@@ -332,7 +368,7 @@
         <div class="row-between" style="margin-bottom:10px;">
           <div>
             <h1>輕盈日誌</h1>
-            <div class="mint-hero-sub" id="hero-date-sub">今天 · v2.1.0</div>
+            <div class="mint-hero-sub" id="hero-date-sub">今天 · v2.2.1</div>
           </div>
           <button class="pill-badge" id="btn-open-badges" onclick="openBadges()">🔥0天 · 🏆0</button>
         </div>
@@ -475,13 +511,13 @@
       </div>
     </section>
 
-    <!-- ==================== TAB 2: 飲食（統一薄荷頁首 + 清晰三步驟） ==================== -->
+    <!-- ==================== TAB 2: 飲食（暖蜜桃頁首 + 淡藍 3 分頁 AI 卡 + 彩色豎條菜品卡） ==================== -->
     <section id="tab-meal" class="hidden">
-      <div class="mint-hero">
+      <div class="peach-hero">
         <div class="row-between">
           <div>
             <h1 id="meal-hero-title">飲食紀錄</h1>
-            <div class="mint-hero-sub" id="meal-hero-sub">三步驟完成 AI 辨識與克數微調</div>
+            <div class="mint-hero-sub" id="meal-hero-sub">三步驟完成拍照 AI、外部 AI 或手動記錄</div>
           </div>
           <button id="btn-cancel-edit" class="pill-badge hidden" onclick="cancelEditMeal()">取消編輯</button>
         </div>
@@ -490,7 +526,7 @@
       <!-- 步驟 1：用餐時間與 4 色餐次膠囊 -->
       <div class="card">
         <div class="sec-head">
-          <div class="sec-badge">1</div>
+          <div class="sec-badge" style="background:rgba(224,122,56,0.16); color:#c2571a;">1</div>
           <div style="flex:1;">
             <div class="sec-title">用餐時間與餐次</div>
             <div class="sec-sub">自動帶入目前時段，可隨時修改</div>
@@ -500,40 +536,41 @@
           <input id="meal-time" type="datetime-local" />
         </div>
         <div class="grid-4" id="meal-type-pills">
-          <button class="mtype-pill" data-type="早餐" onclick="selectMealType('早餐')"><span class="mt-ico">🌅</span><span>早餐</span></button>
-          <button class="mtype-pill" data-type="午餐" onclick="selectMealType('午餐')"><span class="mt-ico">☀️</span><span>午餐</span></button>
-          <button class="mtype-pill" data-type="晚餐" onclick="selectMealType('晚餐')"><span class="mt-ico">🌙</span><span>晚餐</span></button>
-          <button class="mtype-pill" data-type="點心" onclick="selectMealType('點心')"><span class="mt-ico">🍓</span><span>點心</span></button>
+          <button class="mtype-pill" data-type="早餐" onclick="selectMealType('早餐')">🌅 早餐</button>
+          <button class="mtype-pill" data-type="午餐" onclick="selectMealType('午餐')">☀️ 午餐</button>
+          <button class="mtype-pill" data-type="晚餐" onclick="selectMealType('晚餐')">🌙 晚餐</button>
+          <button class="mtype-pill" data-type="點心" onclick="selectMealType('點心')">🍓 點心</button>
         </div>
       </div>
 
-      <!-- 步驟 2：AI 辨識餐點 -->
-      <div class="card">
+      <!-- 步驟 2：淡薰衣草藍專屬輸入區（3 分頁：拍照 AI / 貼上外部 AI / 手動輸入） -->
+      <div class="card card-ai">
         <div class="sec-head">
-          <div class="sec-badge">2</div>
+          <div class="sec-badge" style="background:rgba(79,70,229,0.16); color:#4f46e5;">2</div>
           <div style="flex:1;">
-            <div class="sec-title">AI 辨識餐點</div>
-            <div class="sec-sub">選擇拍照直連或使用外部免費 AI</div>
+            <div class="sec-title">選擇輸入方式</div>
+            <div class="sec-sub">拍照直連、貼上外部 AI 或手動新增</div>
           </div>
           <span id="gemini-status-badge" class="muted bold">未設 Key</span>
         </div>
 
-        <div class="seg-2" style="margin-bottom:12px;">
-          <button id="ai-tab-photo" class="seg-btn active" onclick="setAiTab('photo')">📷 拍照直連 AI</button>
+        <div class="seg-3" style="margin-bottom:12px; background:rgba(255,255,255,0.8);">
+          <button id="ai-tab-photo" class="seg-btn active" onclick="setAiTab('photo')">📷 拍照 AI</button>
           <button id="ai-tab-paste" class="seg-btn" onclick="setAiTab('paste')">📋 貼上外部 AI</button>
+          <button id="ai-tab-manual" class="seg-btn" onclick="setAiTab('manual')">✍️ 手動輸入</button>
         </div>
 
         <!-- 方式 A：拍照直連 -->
         <div id="ai-panel-photo">
           <div class="substep"><span class="substep-num">①</span><span>確認是否有補充資訊要給 AI（選填，可留空）</span></div>
-          <textarea id="photo-hint-input" rows="2" placeholder="例如：標準單人便當盒、飯只吃一半、沒有淋滷汁..." style="margin-bottom:10px;"></textarea>
+          <textarea id="photo-hint-input" rows="2" placeholder="例如：標準單人便當盒、飯只吃一半、沒有淋滷汁..." style="margin-bottom:10px; background:var(--card);"></textarea>
           <div class="substep"><span class="substep-num">②</span><span>拍照或選圖，系統將自動送出並解析（旁放筷子／湯匙更準）</span></div>
           <input id="photo-camera-input" type="file" accept="image/*" capture="environment" class="hidden" onchange="handlePhotoSelected(this)" />
           <input id="photo-gallery-input" type="file" accept="image/*" class="hidden" onchange="handlePhotoSelected(this)" />
-          <div id="gemini-loading" class="sub-card muted hidden" style="text-align:center; padding:16px;">⏳ 正在透過您的個人 Gemini API 解析餐點...</div>
+          <div id="gemini-loading" class="sub-card muted hidden" style="text-align:center; padding:16px; background:var(--card);">⏳ 正在透過您的個人 Gemini API 解析餐點...</div>
           <div id="gemini-btn-row" class="grid-2">
             <button class="btn-primary" onclick="triggerPhoto('camera')">📷 拍照並解析</button>
-            <button class="btn-outline" onclick="triggerPhoto('gallery')">🖼️ 從相簿選圖</button>
+            <button class="btn-sky" onclick="triggerPhoto('gallery')">🖼️ 從相簿選圖</button>
           </div>
         </div>
 
@@ -542,43 +579,52 @@
           <div class="substep"><span class="substep-num">①</span><span>複製分析提示詞</span></div>
           <div class="row" style="margin-bottom:10px;">
             <button class="btn-primary" style="flex:1;" onclick="copyPrompt()">📋 一鍵複製台灣中文提示詞</button>
-            <button class="btn-outline" onclick="togglePromptPreview()">檢視</button>
+            <button class="btn-outline" style="background:var(--card);" onclick="togglePromptPreview()">檢視</button>
           </div>
           <div id="prompt-preview-box" class="hidden" style="margin-bottom:10px;">
-            <textarea id="prompt-preview-text" readonly rows="6" style="font-family:monospace; font-size:11.5px;"></textarea>
+            <textarea id="prompt-preview-text" readonly rows="6" style="font-family:monospace; font-size:11.5px; background:var(--card);"></textarea>
           </div>
           <div class="substep"><span class="substep-num">②</span><span>轉貼至您常用的外部 AI（ChatGPT／Gemini／Claude）並附上餐點照或菜名</span></div>
           <div class="substep" style="margin-top:8px;"><span class="substep-num">③</span><span>將外部 AI 的回覆貼回下方，再點擊「開始解析」</span></div>
-          <textarea id="paste-input" rows="4" placeholder="直接貼上外部 AI 回覆的整段文字或 JSON..."></textarea>
+          <textarea id="paste-input" rows="4" placeholder="直接貼上外部 AI 回覆的整段文字或 JSON..." style="background:var(--card);"></textarea>
           <button class="btn-primary btn-full" style="margin-top:8px;" onclick="parsePasted()">✨ 開始解析並整理成台灣菜名</button>
+        </div>
+
+        <!-- 方式 C：手動輸入 -->
+        <div id="ai-panel-manual" class="hidden">
+          <div class="sub-card" style="background:var(--card);">
+            <div class="bold" style="font-size:13.5px; margin-bottom:4px;">✍️ 自行輸入菜品與營養標示</div>
+            <div class="muted" style="margin-bottom:10px;">適合超商食品、飲品或已知熱量的餐點，點下方按鈕即可在步驟 ③ 新增空白菜品卡自由填寫。</div>
+            <button class="btn-primary btn-full" onclick="addEmptyDraft(true)">＋ 新增一道空白菜品到下方明細</button>
+          </div>
         </div>
       </div>
 
       <div id="norm-alerts"></div>
 
-      <!-- 步驟 3：確認與微調菜品明細 -->
+      <!-- 步驟 3：菜品明細確認 -->
       <div id="draft-section" class="card">
         <div class="sec-head">
-          <div class="sec-badge" style="background:rgba(15,76,74,0.14); color:var(--primary-deep);">3</div>
+          <div class="sec-badge">3</div>
           <div style="flex:1;">
-            <div class="sec-title">確認與微調菜品明細</div>
+            <div class="sec-title">菜品明細確認</div>
             <div class="sec-sub" id="draft-meal-style">修改克數或點倍率，營養素自動換算</div>
           </div>
-          <button class="btn-outline btn-sm" onclick="addEmptyDraft()">＋加菜</button>
+          <button class="btn-secondary btn-sm" onclick="addEmptyDraft()">＋加菜</button>
         </div>
 
         <div style="margin-bottom:12px;">
           <label>本餐簡短標題（顯示於首頁卡片，AI 自動生成可修改）</label>
-          <input id="meal-title-input" type="text" placeholder="例如：鯖魚便當、菠菜蛋番茄餐..." />
+          <input id="meal-title-input" type="text" placeholder="例如：炸排骨雙主菜便當、鯖魚菠菜烘蛋餐..." />
         </div>
 
-        <!-- 5 色 Bento 營養加總 -->
+        <div class="muted" style="margin-bottom:6px; font-size:11px;"><strong>本餐自動加總</strong>（隨下方明細自動計算，免手動填）</div>
         <div class="grid-5" style="margin-bottom:14px;">
-          <div class="macro-pill" style="background:rgba(15,76,74,0.11);"><div class="mp-lbl" style="color:#0f4c4a;">熱量</div><div id="draft-sum-cal" class="mp-val num">0</div><div class="mp-u">kcal</div></div>
-          <div class="macro-pill" style="background:rgba(13,148,136,0.11);"><div class="mp-lbl" style="color:#0d9488;">蛋白</div><div id="draft-sum-p" class="mp-val num">0</div><div class="mp-u">g</div></div>
-          <div class="macro-pill" style="background:rgba(99,102,241,0.11);"><div class="mp-lbl" style="color:#6366f1;">碳水</div><div id="draft-sum-c" class="mp-val num">0</div><div class="mp-u">g</div></div>
-          <div class="macro-pill" style="background:rgba(217,119,6,0.11);"><div class="mp-lbl" style="color:#d97706;">脂肪</div><div id="draft-sum-f" class="mp-val num">0</div><div class="mp-u">g</div></div>
-          <div class="macro-pill" style="background:rgba(22,163,74,0.11);"><div class="mp-lbl" style="color:#16a34a;">纖維</div><div id="draft-sum-fib" class="mp-val num">0</div><div class="mp-u">g</div></div>
+          <div class="macro-pill" style="background:rgba(249,115,22,0.16);"><div class="mp-lbl" style="color:#ea580c;">熱量</div><div id="draft-sum-cal" class="mp-val num">0</div><div class="mp-u">kcal</div></div>
+          <div class="macro-pill" style="background:rgba(13,148,136,0.16);"><div class="mp-lbl" style="color:#0d9488;">蛋白</div><div id="draft-sum-p" class="mp-val num">0</div><div class="mp-u">g</div></div>
+          <div class="macro-pill" style="background:rgba(99,102,241,0.16);"><div class="mp-lbl" style="color:#6366f1;">碳水</div><div id="draft-sum-c" class="mp-val num">0</div><div class="mp-u">g</div></div>
+          <div class="macro-pill" style="background:rgba(217,119,6,0.16);"><div class="mp-lbl" style="color:#d97706;">脂肪</div><div id="draft-sum-f" class="mp-val num">0</div><div class="mp-u">g</div></div>
+          <div class="macro-pill" style="background:rgba(22,163,74,0.16);"><div class="mp-lbl" style="color:#16a34a;">纖維</div><div id="draft-sum-fib" class="mp-val num">0</div><div class="mp-u">g</div></div>
         </div>
 
         <div id="draft-items-list"></div>
@@ -586,30 +632,31 @@
       </div>
     </section>
 
-    <!-- ==================== TAB 3: 體態（整合薄荷頁首 + 近7天趨勢 + 月份收折） ==================== -->
+    <!-- ==================== TAB 3: 體態（晴空藍漸層 + 3 柔彩方塊 + 體重體脂雙變化 + 淡紫月份收折） ==================== -->
     <section id="tab-body" class="hidden">
-      <div class="mint-hero">
+      <div class="sky-hero">
         <h1>體態動線</h1>
         <div class="mint-hero-sub">追蹤近 7 天變化與長期體重／體脂趨勢</div>
-        <div class="body-hero-box">
-          <div>
-            <div class="body-stat-lbl">目前體重</div>
-            <div id="body-sum-weight" class="body-stat-val num">--</div>
+        <div class="body-tiles">
+          <div class="btile btile-sky">
+            <div class="btile-lbl">目前體重</div>
+            <div id="body-sum-weight" class="btile-val num">--</div>
           </div>
-          <div>
-            <div class="body-stat-lbl">目前體脂</div>
-            <div id="body-sum-fat" class="body-stat-val num">--</div>
+          <div class="btile btile-amber">
+            <div class="btile-lbl">目前體脂</div>
+            <div id="body-sum-fat" class="btile-val num">--</div>
           </div>
-          <div>
-            <div class="body-stat-lbl">較起始變化</div>
-            <div id="body-sum-diff" class="body-stat-val num">--</div>
+          <div class="btile btile-mint">
+            <div class="btile-lbl">較起始變化</div>
+            <div id="body-sum-diff" class="btile-val num">--</div>
+            <div id="body-sum-fat-diff" class="btile-sub num">體脂 --</div>
           </div>
         </div>
       </div>
 
       <div class="card">
         <div class="sec-head">
-          <div class="sec-badge">⚖️</div>
+          <div class="sec-badge" style="background:rgba(2,132,199,0.15); color:#0284c7;">⚖️</div>
           <div style="flex:1;">
             <div class="sec-title">新增體重與體脂</div>
             <div class="sec-sub">支援同日多筆紀錄</div>
@@ -620,15 +667,15 @@
           <input id="body-time" type="datetime-local" />
         </div>
         <div class="grid-2" style="margin-bottom:10px;">
-          <div><label>體重 (kg)</label><input id="body-weight" type="number" step="0.1" placeholder="69.5" style="text-align:center; font-size:17px; font-weight:800;" /></div>
-          <div><label>體脂率 (%) 選填</label><input id="body-fat" type="number" step="0.1" placeholder="22.4" style="text-align:center; font-size:17px; font-weight:800;" /></div>
+          <div><label>體重 (kg)</label><input id="body-weight" class="inp-sky" type="number" step="0.1" placeholder="69.5" style="text-align:center; font-size:18px; font-weight:800;" /></div>
+          <div><label>體脂率 (%) 選填</label><input id="body-fat" class="inp-amber" type="number" step="0.1" placeholder="22.4" style="text-align:center; font-size:18px; font-weight:800;" /></div>
         </div>
-        <button class="btn-primary btn-full" onclick="addBodyLog()">＋ 儲存體態紀錄</button>
+        <button class="btn-navy btn-full" onclick="addBodyLog()">＋ 儲存體態紀錄</button>
       </div>
 
       <div class="card">
         <div class="sec-head">
-          <div class="sec-badge">📈</div>
+          <div class="sec-badge" style="background:rgba(2,132,199,0.15); color:#0284c7;">📈</div>
           <div style="flex:1;">
             <div class="sec-title">體態趨勢曲線</div>
             <div class="sec-sub">可切換近期趨勢與全部歷史</div>
@@ -649,30 +696,30 @@
 
       <div class="card">
         <div class="sec-head">
-          <div class="sec-badge" style="background:rgba(79,70,229,0.14); color:#4f46e5;">🕒</div>
+          <div class="sec-badge" style="background:rgba(124,58,237,0.14); color:#7c3aed;">🕒</div>
           <div style="flex:1;">
             <div class="sec-title">歷史紀錄</div>
-            <div class="sec-sub" id="body-hist-sub">預設顯示最近 5 筆，較早紀錄按月收折</div>
+            <div class="sec-sub" id="body-hist-sub">依時間倒序顯示最近 5 筆，較早紀錄按月隱藏</div>
           </div>
-          <span id="body-count" class="chip">共 0 筆</span>
+          <span id="body-count" class="chip" style="background:#f0e9ff; color:#5b21b6; border-color:transparent;">共 0 筆</span>
         </div>
         <div id="body-list"></div>
       </div>
     </section>
 
-    <!-- ==================== TAB 4: 設定（統一薄荷頁首 + 彩色圖示徽章） ==================== -->
+    <!-- ==================== TAB 4: 設定（淡薰衣草漸層 + 分色卡片） ==================== -->
     <section id="tab-settings" class="hidden">
-      <div class="mint-hero">
+      <div class="lavender-hero">
         <h1>個人設定</h1>
-        <div class="mint-hero-sub">外觀主題、每日建議額度與本機資料管理 · v2.1.0</div>
+        <div class="mint-hero-sub">外觀主題、每日建議額度與本機資料管理 · v2.2.1</div>
       </div>
 
       <div class="card">
         <div class="sec-head">
-          <div class="sec-badge">🎨</div>
+          <div class="sec-badge" style="background:rgba(124,58,237,0.14); color:#7c3aed;">🎨</div>
           <div style="flex:1;">
             <div class="sec-title">外觀主題設定</div>
-            <div class="sec-sub">支援淺色薄荷風與深色夜間模式</div>
+            <div class="sec-sub">支援淺色柔彩風與深色夜間模式</div>
           </div>
         </div>
         <div class="seg-3">
@@ -732,16 +779,16 @@
         </div>
       </div>
 
-      <div class="card">
+      <div class="card card-ai">
         <div class="sec-head">
-          <div class="sec-badge" style="background:rgba(79,70,229,0.14); color:#4f46e5;">🔑</div>
+          <div class="sec-badge" style="background:rgba(79,70,229,0.16); color:#4f46e5;">🔑</div>
           <div style="flex:1;">
             <div class="sec-title">個人 Gemini API Key（BYOK）</div>
             <div class="sec-sub">僅儲存在本機瀏覽器，不經第三方伺服器</div>
           </div>
         </div>
         <div class="row">
-          <input id="api-key-input" type="password" placeholder="貼上 AIzaSy... 金鑰" />
+          <input id="api-key-input" type="password" placeholder="貼上 AIzaSy... 金鑰" style="background:var(--card);" />
           <button class="btn-primary" onclick="saveApiKey()">儲存</button>
         </div>
         <details style="margin-top:8px;" class="muted">
@@ -755,7 +802,7 @@
         </details>
       </div>
 
-      <div class="card">
+      <div class="card card-warm">
         <div class="sec-head">
           <div class="sec-badge" style="background:rgba(217,119,6,0.14); color:#d97706;">🛡️</div>
           <div style="flex:1;">
@@ -808,26 +855,26 @@
 
 【重要規範】
 1. 語言與用詞：全程使用「台灣繁體中文」日常食材名稱，嚴禁使用大陸用語（例如：必須寫「馬鈴薯」不可寫土豆、「花生」才叫土豆、「番茄」不可寫西紅柿、「高麗菜」不可寫包菜/捲心菜、「地瓜」不可寫紅薯）。
-2. 名稱一致性規則：
+2. 簡短餐點標題（meal_title）：請替這整餐取一個 4～12 字的簡短台灣日常名稱（例如便當就寫「鯖魚便當」、「炸排骨炒牛肉便當」，組合餐就寫「鯖魚菠菜烘蛋餐」），方便顯示在清單摘要。
+3. 菜名與烹調／醬料標示規範（防誤判關鍵）：
    - 綠色花椰菜統一稱「綠花椰」，白色花椰菜統一稱「白花椰」。
-   - 若需標示烹調方式，統一用「標準食材名 (烹調方式)」格式（例如：綠花椰 (水煮)、高麗菜 (炒)、雞腿 (滷)）。
-3. 簡短餐點標題 (meal_title)：
-   - 請針對整份餐點給一個 4～12 字的簡短說明（例如：「鯖魚便當」、「菠菜番茄烘蛋餐」、「雞胸肉健康餐盒」），顯示於首頁清單。
-4. 餐盒類型與醬料／隱藏油脂判斷：
-   - 先判斷餐點屬於「水煮健康餐盒」、「一般台式便當／自助餐」還是「重口味／油炸／燴飯」，依此估算配菜基本烹調吸油量。
-   - 若有明顯可見的淋醬、滷汁、肉燥、胡麻醬、美乃滋或厚重油光，請單獨列成一項，方便使用者依實際食用情況刪減。
+   - 每道菜的名稱皆須明確標註烹調方式與可見醬料，統一用「標準食材名 (烹調方式／醬料)」格式（例如：白花椰 (炒)、綠花椰 (水煮)、高麗菜 (佐胡麻醬)、牛肉 (炒／勾芡)、排骨 (炸)、白飯 (淋滷汁)），讓使用者一眼確認該道菜已包含對應油脂或醬汁。
+4. 成品計算法（嚴禁重複計算油脂）：
+   - 每道菜的熱量與營養素一律以「最終成品」估算：直接將該道菜的炒菜吸油量、油炸裹粉吸油、勾芡澱粉、或淋在該菜上的醬料／滷汁（如胡麻醬、美乃滋、滷汁）直接計入該道菜本身。
+   - 請先判斷便當整體風格（「水煮健康餐盒」、「一般台式便當／自助餐」、「重口味／油炸／燴飯」），再據此合理估算各道菜的成品油脂量。
+   - 嚴禁另外新增「便當烹調用油估算／炒菜用油」等獨立項目，避免與各道菜重複計算油脂（僅當畫面中有獨立分裝的沾醬碟或醬包時，才單獨列項）。
 5. 份量估算：請先觀察畫面中的餐具（如筷子、湯匙、便當盒格數、碗）作為比例尺推估克重。
 6. 輸出格式：請在最後附上嚴格符合以下格式的 JSON 區塊（數值皆為數字不含單位）：
 
 \`\`\`json
 {
-  "meal_title": "鯖魚便當",
+  "meal_title": "炸排骨炒牛肉便當",
   "meal_style": "一般台式便當（中等用油）",
   "meal_note": "標準單人便當盒，旁有湯匙作比例尺",
   "items": [
-    { "name": "白飯", "portion": "1碗 (約200g)", "calories": 280, "protein": 5.0, "carbs": 62.0, "fat": 0.5, "fiber": 0.6 },
+    { "name": "白飯 (淋滷汁)", "portion": "半碗 (約100g)", "calories": 165, "protein": 3.0, "carbs": 32.0, "fat": 2.0, "fiber": 0.3 },
     { "name": "綠花椰 (水煮)", "portion": "1格 (約80g)", "calories": 28, "protein": 2.4, "carbs": 5.0, "fat": 0.3, "fiber": 2.2 },
-    { "name": "便當淋滷汁與炒菜用油估算", "portion": "約1.5湯匙", "calories": 95, "protein": 1.0, "carbs": 3.0, "fat": 9.0, "fiber": 0.0 }
+    { "name": "高麗菜 (佐胡麻醬)", "portion": "1格 (約85g)", "calories": 78, "protein": 2.0, "carbs": 6.5, "fat": 5.0, "fiber": 1.6 }
   ]
 }
 \`\`\``;
@@ -935,10 +982,10 @@
 
     function setAiTab(tab) {
       aiTab = tab;
-      document.getElementById('ai-tab-photo').classList.toggle('active', tab === 'photo');
-      document.getElementById('ai-tab-paste').classList.toggle('active', tab === 'paste');
-      document.getElementById('ai-panel-photo').classList.toggle('hidden', tab !== 'photo');
-      document.getElementById('ai-panel-paste').classList.toggle('hidden', tab !== 'paste');
+      ['photo', 'paste', 'manual'].forEach(t => {
+        document.getElementById(`ai-tab-${t}`).classList.toggle('active', tab === t);
+        document.getElementById(`ai-panel-${t}`).classList.toggle('hidden', tab !== t);
+      });
     }
 
     // ====== Calculations & Progress Summary ======
@@ -1489,14 +1536,22 @@
       if (forceOpen === true) box.classList.remove('hidden'); else box.classList.toggle('hidden');
     }
     function copyPrompt() {
-      togglePromptPreview(true);
-      const ta = document.getElementById('prompt-preview-text');
-      ta.focus(); ta.select();
+      const fallbackCopy = () => {
+        const tmp = document.createElement('textarea');
+        tmp.value = STANDARD_PROMPT;
+        tmp.style.position = 'fixed';
+        tmp.style.opacity = '0';
+        document.body.appendChild(tmp);
+        tmp.focus(); tmp.select();
+        try { document.execCommand('copy'); toast('✓ 已複製台灣中文分析提示詞'); }
+        catch (e) { toast('複製失敗，請點「檢視」手動複製', true); }
+        document.body.removeChild(tmp);
+      };
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(STANDARD_PROMPT)
           .then(() => toast('✓ 已複製台灣中文分析提示詞'))
-          .catch(() => { try { document.execCommand('copy'); toast('✓ 已複製提示詞'); } catch(e) { toast('已展開並全選，請點複製'); } });
-      } else { try { document.execCommand('copy'); toast('✓ 已複製提示詞'); } catch(e) { toast('已展開並全選，請點複製'); } }
+          .catch(fallbackCopy);
+      } else { fallbackCopy(); }
     }
     function scrollToDraft() {
       setTimeout(() => {
@@ -1589,9 +1644,10 @@
         document.getElementById('gemini-btn-row').classList.remove('hidden');
       }
     }
-    function addEmptyDraft() {
+    function addEmptyDraft(scroll = false) {
       draftItems.push({ id: Date.now(), name: '', portion: '1份', grams: null, calories: 0, protein: 0, carbs: 0, fat: 0, fiber: 0, ambiguousPotato: false });
       renderDraft();
+      if (scroll) scrollToDraft();
     }
     function scaleDraftGrams(id, newGrams) {
       const it = draftItems.find(x => x.id === id), g = parseFloat(newGrams);
@@ -1642,33 +1698,37 @@
       document.getElementById('draft-meal-style').textContent = draftMealStyle ? `AI 判定：${draftMealStyle}` : '修改克數或點倍率，營養素自動換算';
       const list = document.getElementById('draft-items-list');
       if (!draftItems.length) {
-        list.innerHTML = `<div class="sub-card muted" style="text-align:center; padding:22px;">尚未加入菜品，請由步驟 ② 辨識或點右上「＋加菜」</div>`;
+        list.innerHTML = `<div class="sub-card muted" style="text-align:center; padding:22px;">尚未加入菜品，請由步驟 ② 拍照／貼上 AI 或手動新增</div>`;
         updateDraftSums(); return;
       }
-      list.innerHTML = draftItems.map((it, idx) => `
-        <div class="dish-edit-card">
+      const palette = ['#f97316', '#0d9488', '#6366f1', '#d97706', '#16a34a'];
+      list.innerHTML = draftItems.map((it, idx) => {
+        const stripe = palette[idx % palette.length];
+        return `
+        <div class="dish-edit-card" style="border-left-color:${stripe};">
           <div class="row-between" style="margin-bottom:8px;">
-            <span class="dish-num-tag">菜品 #${idx + 1}</span>
+            <span class="dish-num-tag" style="background:${stripe};">菜品 #${idx + 1}</span>
             <button class="btn-danger btn-sm" style="border:none; padding:3px 6px;" onclick="removeDraft(${it.id})">🗑 移除</button>
           </div>
           <div class="row" style="margin-bottom:8px;">
-            <input type="text" value="${escHtml(it.name)}" placeholder="菜名" oninput="updateDraftVal(${it.id},'name',this.value)" style="flex:2;" />
+            <input type="text" value="${escHtml(it.name)}" placeholder="菜名（例如：白飯 (淋滷汁)）" oninput="updateDraftVal(${it.id},'name',this.value)" style="flex:2;" />
             <input type="number" value="${it.grams != null ? Math.round(it.grams) : ''}" placeholder="克數 g" onchange="scaleDraftGrams(${it.id},this.value)" style="flex:1;" />
           </div>
           <div class="row" style="margin-bottom:9px;">
-            <span class="muted">等比例快調：</span>
+            <span class="muted">等比例：</span>
             <button class="chip" onclick="scaleDraftRatio(${it.id},0.5)">×0.5</button>
             <button class="chip" onclick="scaleDraftRatio(${it.id},0.75)">×0.75</button>
             <button class="chip" onclick="scaleDraftRatio(${it.id},1.5)">×1.5</button>
           </div>
           <div class="grid-5">
-            <div class="nut-cell"><label style="color:#0f4c4a;">熱量</label><input type="number" value="${it.calories}" oninput="updateDraftVal(${it.id},'calories',this.value)" style="background:rgba(15,76,74,0.08);" /></div>
-            <div class="nut-cell"><label style="color:#0d9488;">蛋白</label><input type="number" step="0.1" value="${it.protein}" oninput="updateDraftVal(${it.id},'protein',this.value)" style="background:rgba(13,148,136,0.08);" /></div>
-            <div class="nut-cell"><label style="color:#6366f1;">碳水</label><input type="number" step="0.1" value="${it.carbs}" oninput="updateDraftVal(${it.id},'carbs',this.value)" style="background:rgba(99,102,241,0.08);" /></div>
-            <div class="nut-cell"><label style="color:#d97706;">脂肪</label><input type="number" step="0.1" value="${it.fat}" oninput="updateDraftVal(${it.id},'fat',this.value)" style="background:rgba(217,119,6,0.08);" /></div>
-            <div class="nut-cell"><label style="color:#16a34a;">纖維</label><input type="number" step="0.1" value="${it.fiber}" oninput="updateDraftVal(${it.id},'fiber',this.value)" style="background:rgba(22,163,74,0.08);" /></div>
+            <div class="nut-cell"><label style="color:#ea580c;">熱量</label><input type="number" value="${it.calories}" oninput="updateDraftVal(${it.id},'calories',this.value)" style="background:rgba(249,115,22,0.14); border-color:rgba(249,115,22,0.32);" /></div>
+            <div class="nut-cell"><label style="color:#0d9488;">蛋白</label><input type="number" step="0.1" value="${it.protein}" oninput="updateDraftVal(${it.id},'protein',this.value)" style="background:rgba(13,148,136,0.14); border-color:rgba(13,148,136,0.32);" /></div>
+            <div class="nut-cell"><label style="color:#6366f1;">碳水</label><input type="number" step="0.1" value="${it.carbs}" oninput="updateDraftVal(${it.id},'carbs',this.value)" style="background:rgba(99,102,241,0.14); border-color:rgba(99,102,241,0.32);" /></div>
+            <div class="nut-cell"><label style="color:#d97706;">脂肪</label><input type="number" step="0.1" value="${it.fat}" oninput="updateDraftVal(${it.id},'fat',this.value)" style="background:rgba(217,119,6,0.14); border-color:rgba(217,119,6,0.32);" /></div>
+            <div class="nut-cell"><label style="color:#16a34a;">纖維</label><input type="number" step="0.1" value="${it.fiber}" oninput="updateDraftVal(${it.id},'fiber',this.value)" style="background:rgba(22,163,74,0.14); border-color:rgba(22,163,74,0.32);" /></div>
           </div>
-        </div>`).join('');
+        </div>`;
+      }).join('');
       updateDraftSums();
     }
 
@@ -1783,14 +1843,14 @@
       db.bodyLogs = db.bodyLogs.filter(b => b.id !== id);
       persist(); renderBody();
     }
-    function renderBodyRowHtml(l, delta) {
-      const deltaBadge = (delta != null && Math.abs(delta) >= 0.05)
-        ? `<span class="delta-pill ${delta < 0 ? 'delta-down' : 'delta-up'}">${delta > 0 ? '+' : ''}${delta.toFixed(1)}</span>`
-        : '';
-      return `<div class="row-between sub-card" style="margin-bottom:6px; border:none;">
-        <div>
-          <div class="bold num">${l.weight.toFixed(1)} kg${l.fat != null ? ` · 體脂 ${l.fat.toFixed(1)}%` : ''}${deltaBadge}</div>
-          <div class="muted num">${l.time.replace('T', ' ')}</div>
+    function renderBodyRowHtml(l) {
+      const fatBadge = l.fat != null ? `<span class="fat-badge">體脂 ${l.fat.toFixed(1)}%</span>` : '';
+      return `<div class="row-between sub-card" style="margin-bottom:6px; background:var(--bg);">
+        <div class="row" style="gap:8px; flex:1; min-width:0;">
+          <span class="pill-badge num" style="font-size:11px; padding:4px 7px; flex-shrink:0;">${l.time.slice(5, 16).replace('T', ' ').replace('-', '/')}</span>
+          <div style="min-width:0;">
+            <span class="bold num" style="font-size:14.5px;">${l.weight.toFixed(1)} kg</span>${fatBadge}
+          </div>
         </div>
         <button class="btn-danger btn-sm" onclick="deleteBodyLog(${l.id})">刪除</button>
       </div>`;
@@ -1800,9 +1860,13 @@
       const latest = logs.length ? logs[logs.length - 1] : null;
       const first = logs.length ? logs[0] : null;
       const diff = (latest && first) ? (latest.weight - first.weight) : null;
+      const fatLogsAll = logs.filter(l => l.fat != null);
+      const fatDiff = fatLogsAll.length >= 2 ? (fatLogsAll[fatLogsAll.length - 1].fat - fatLogsAll[0].fat) : null;
+
       document.getElementById('body-sum-weight').textContent = latest ? `${latest.weight.toFixed(1)} kg` : '--';
       document.getElementById('body-sum-fat').textContent = (latest && latest.fat != null) ? `${latest.fat.toFixed(1)} %` : '--';
       document.getElementById('body-sum-diff').textContent = diff != null ? `${diff > 0 ? '+' : ''}${diff.toFixed(1)} kg` : '--';
+      document.getElementById('body-sum-fat-diff').textContent = fatDiff != null ? `體脂 ${fatDiff > 0 ? '+' : ''}${fatDiff.toFixed(1)}%` : '體脂 --';
 
       // Filter by selected range
       let filtered = logs;
@@ -1818,9 +1882,9 @@
       const series = isWeight
         ? filtered.map(l => ({ time: l.time, val: l.weight }))
         : filtered.filter(l => l.fat != null).map(l => ({ time: l.time, val: l.fat }));
-      const allSeriesCount = isWeight ? logs.length : logs.filter(l => l.fat != null).length;
+      const allSeriesCount = isWeight ? logs.length : fatLogsAll.length;
       const unit = isWeight ? 'kg' : '%';
-      const strokeColor = isWeight ? 'var(--primary)' : 'var(--accent-orange)';
+      const strokeColor = isWeight ? '#0ea5e9' : 'var(--accent-orange)';
       const rangeLbl = bodyRangeDays === 0 ? '全部' : `近 ${bodyRangeDays} 天`;
 
       // Range summary strip
@@ -1874,13 +1938,9 @@
         </svg>`;
       }
 
-      // History: Recent 5 + Older grouped by month
+      // History: Reverse chronological (newest on top), Recent 5 + Older hidden in lavender monthly accordions
       document.getElementById('body-count').textContent = `共 ${logs.length} 筆`;
-      document.getElementById('body-hist-sub').textContent = logs.length > 5 ? '預設顯示最近 5 筆，較早紀錄按月收折' : `目前共 ${logs.length} 筆紀錄`;
-      const deltaById = {};
-      for (let i = 0; i < logs.length; i++) {
-        deltaById[logs[i].id] = i > 0 ? logs[i].weight - logs[i - 1].weight : null;
-      }
+      document.getElementById('body-hist-sub').textContent = logs.length > 5 ? '依時間倒序顯示最近 5 筆，較早紀錄按月隱藏' : '依時間倒序顯示（最新在最上方）';
       const rev = [...logs].reverse();
       const recent = rev.slice(0, 5);
       const older = rev.slice(5);
@@ -1888,23 +1948,22 @@
       if (!logs.length) {
         html = `<div class="muted" style="text-align:center; padding:14px;">尚無紀錄，從上方新增第一筆吧！</div>`;
       } else {
-        html += recent.map(l => renderBodyRowHtml(l, deltaById[l.id])).join('');
+        html += recent.map(l => renderBodyRowHtml(l)).join('');
         if (older.length) {
           const groups = {};
           older.forEach(l => {
             const mKey = `${l.time.slice(0, 4)} 年 ${l.time.slice(5, 7)} 月`;
             (groups[mKey] = groups[mKey] || []).push(l);
           });
-          html += `<div class="muted bold" style="margin:10px 0 6px;">較早月份紀錄（點按展開）</div>`;
           Object.entries(groups).forEach(([mKey, mLogs]) => {
             const isOpen = expandedBodyMonths.has(mKey);
             const avgW = mLogs.reduce((s, x) => s + x.weight, 0) / mLogs.length;
-            html += `<div class="month-group">
+            html += `<div class="month-group" style="margin-top:8px;">
               <button class="month-head" onclick="toggleBodyMonth('${mKey}')">
                 <span class="bold">📅 ${mKey}</span>
-                <span class="muted">${mLogs.length} 筆 · 均 ${avgW.toFixed(1)} kg ${isOpen ? '⌃' : '⌄'}</span>
+                <span style="font-size:11.5px; font-weight:700;">${mLogs.length} 筆 · 均 ${avgW.toFixed(1)} kg ${isOpen ? '⌃' : '⌄'}</span>
               </button>
-              ${isOpen ? `<div class="month-body">${mLogs.map(l => renderBodyRowHtml(l, deltaById[l.id])).join('')}</div>` : ''}
+              ${isOpen ? `<div class="month-body">${mLogs.map(l => renderBodyRowHtml(l)).join('')}</div>` : ''}
             </div>`;
           });
         }
