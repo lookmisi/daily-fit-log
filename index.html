@@ -1398,7 +1398,7 @@
       const unlocked = summary.badges.filter(b => b.ok).length;
       document.getElementById('btn-open-badges').textContent = `🔥${summary.streak}天 · 🏆${unlocked}`;
       const isToday = selectedDate === localDateStr();
-      document.getElementById('hero-date-sub').textContent = `${isToday ? '今天' : selectedDate} · v2.1.0`;
+      document.getElementById('hero-date-sub').textContent = `${isToday ? '今天' : selectedDate} · v2.2.1`;
       document.getElementById('home-date-picker').value = selectedDate;
       document.getElementById('btn-back-today').classList.toggle('hidden', isToday);
 
